@@ -15,6 +15,7 @@ edges = [
     ("CDP-DAG", "PG"),
     ("CDP-DAG", "PS"),
     ("PG", "CL"),
+    ("PG", "LPG"),
     ("PA", "DG"),
     ("DG", "PC"),
     ("DG", "PE"),
@@ -39,6 +40,7 @@ pos = {
     "PG": (7.3, 4.2),
     "PS": (7.3, 3.6),
     "CL": (9, 4.2),
+    "LPG": (9, 3.4),
     "DG": (6.3, 2),
     "PC": (7.6, 2.6),
     "LPC": (9, 2.6),
@@ -53,7 +55,7 @@ pos = {
 host_nodes = ["DHAP", "G3P", "LPA", "PA", "CDP-DAG"]
 
 buchnera_enriched_nodes = [
-    "DG", "PI", "PG", "CL", "PC", "PE", "PS", "LPC", "LPE"
+    "DG", "PI", "PG", "CL", "PC", "PE", "PS", "LPC", "LPE","LPG"
 ]
 
 node_colors = [
